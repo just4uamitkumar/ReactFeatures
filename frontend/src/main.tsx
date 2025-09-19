@@ -14,9 +14,7 @@ import { store } from "./redux/store/index.tsx";
 //Pages
 import Home from "./components/pages/Home/index.tsx";
 import Jyotirling from "./components/pages/Jyotirling/index.tsx";
-import Code from "./components/pages/Code/index.tsx";
 import DevoteeDetails from "./components/pages/Devotee/DevoteeDetail/index.tsx";
-import Develop from "./components/pages/Develop/index.tsx";
 import ToDoList from "./components/pages/ToDoList/index.tsx";
 import Gallery from "./components/pages/Gallery/index.tsx";
 import Products from "./components/pages/Products/index.tsx";
@@ -31,9 +29,7 @@ const router = createBrowserRouter(
       <Route path="/jyotirlinga" element={<Jyotirling />} />
       <Route path="/devotee" element={<Suspense><Devotee /></Suspense>}/>
       <Route path="/devotee/:id" element={<DevoteeDetails />}/>
-      <Route path="/code" element={<Code />} />
       <Route path="/todoList" element={<ToDoList />} />
-      <Route path="/develop" element={<Develop />} />
       <Route path="/products" element={<Products />} />
       <Route path="/gallery" element={<Gallery />} />
       <Route path="*" element={<h1>404 - Page Not Found</h1>} />

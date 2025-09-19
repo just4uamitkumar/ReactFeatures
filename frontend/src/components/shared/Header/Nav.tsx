@@ -23,16 +23,6 @@ const Nav: React.FC = () => {
             </Link>
           </li>
           <li>
-            <Link to="/devotee">
-              Devotee
-            </Link>
-          </li>
-          <li>
-            <Link to="/code">
-              Code
-            </Link>
-          </li>
-          <li>
             <Link to="/develop">
               Develop
             </Link>
